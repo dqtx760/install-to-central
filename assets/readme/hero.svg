@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="100%" viewBox="0 0 1200 320"
+     role="img" aria-labelledby="title desc">
+  <title id="title">install-to-central</title>
+  <desc id="desc">Central skill hub syncing Junction links to Claude, Codex, Reasonix, WorkBuddy, and Doubao, refreshing skills-manager.html, and pushing updates to GitHub.</desc>
+
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="60%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0A192F"/>
+    </linearGradient>
+    <radialGradient id="cyan-glow" cx="62%" cy="46%" r="42%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hub-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="320" rx="22" fill="url(#bg-grad)"/>
+  <rect width="1200" height="320" rx="22" fill="url(#cyan-glow)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="21" fill="none" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- Left Title Block -->
+  <g id="title-block">
+    <!-- Eyebrow Pill -->
+    <rect x="52" y="38" width="352" height="32" rx="16" fill="#0F172A" stroke="#0891B2" stroke-width="1.5"/>
+    <circle cx="72" cy="54" r="5" fill="#22D3EE"/>
+    <text x="86" y="59" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600">CENTRAL SKILL HUB · JUNCTION</text>
+
+    <!-- Project Name -->
+    <text x="52" y="128" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="50" font-weight="800" letter-spacing="-1">install-to-central</text>
+
+    <!-- Description -->
+    <text x="52" y="168" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="21" font-weight="500">中央技能仓库安装与卸载全链路闭环</text>
+    <text x="52" y="198" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="18">5 端软链自动同步 · HTML 面板更新 · Git 精准推送</text>
+
+    <!-- Bottom Loop Pills -->
+    <g transform="translate(52, 240)">
+      <rect x="0" y="0" width="154" height="40" rx="10" fill="#111C33" stroke="#1E293B" stroke-width="1.5"/>
+      <circle cx="18" cy="20" r="4.5" fill="#22D3EE"/>
+      <text x="31" y="26" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600">Clone &amp; Lock</text>
+
+      <rect x="166" y="0" width="154" height="40" rx="10" fill="#111C33" stroke="#1E293B" stroke-width="1.5"/>
+      <circle cx="184" cy="20" r="4.5" fill="#34D399"/>
+      <text x="197" y="26" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600">Junction ×5</text>
+
+      <rect x="332" y="0" width="158" height="40" rx="10" fill="#111C33" stroke="#1E293B" stroke-width="1.5"/>
+      <circle cx="350" cy="20" r="4.5" fill="#22D3EE"/>
+      <text x="363" y="26" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600">HTML &amp; Push</text>
+    </g>
+  </g>
+
+  <!-- Subtle Vertical Divider -->
+  <line x1="560" y1="36" x2="560" y2="284" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Right Architecture Diagram -->
+  <g id="sync-architecture">
+    <!-- Junction Fan-out Paths (Cyan) -->
+    <path d="M 786 136 C 825 136, 825 50, 864 50" fill="none" stroke="#22D3EE" stroke-width="2" stroke-opacity="0.7"/>
+    <path d="M 786 136 C 825 136, 825 88, 864 88" fill="none" stroke="#22D3EE" stroke-width="2" stroke-opacity="0.7"/>
+    <path d="M 786 136 L 864 126" fill="none" stroke="#22D3EE" stroke-width="2" stroke-opacity="0.85"/>
+    <path d="M 786 136 C 825 136, 825 164, 864 164" fill="none" stroke="#22D3EE" stroke-width="2" stroke-opacity="0.7"/>
+    <path d="M 786 136 C 825 136, 825 202, 864 202" fill="none" stroke="#22D3EE" stroke-width="2" stroke-opacity="0.7"/>
+
+    <!-- Downstream Output Paths (Emerald, routed in y=232 corridor) -->
+    <path d="M 681 196 L 681 232 L 715 232 L 715 246" fill="none" stroke="#34D399" stroke-width="2" stroke-opacity="0.85"/>
+    <path d="M 681 232 L 1005 232 L 1005 246" fill="none" stroke="#34D399" stroke-width="2" stroke-opacity="0.85"/>
+
+    <!-- Central Hub Node -->
+    <rect x="576" y="76" width="210" height="120" rx="14" fill="#0F172A" stroke="url(#hub-border)" stroke-width="2"/>
+    <text x="594" y="106" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700">CENTRAL HUB</text>
+    <text x="594" y="141" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700">~/.agents/skills</text>
+    <text x="594" y="174" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" font-size="16">Antigravity 直读</text>
+    <circle cx="786" cy="136" r="4.5" fill="#22D3EE"/>
+    <circle cx="681" cy="196" r="4.5" fill="#34D399"/>
+
+    <!-- 5 Target Agents (Junction Links) -->
+    <g transform="translate(864, 34)">
+      <rect x="0" y="0" width="280" height="32" rx="8" fill="#111C33" stroke="#1E3A5F" stroke-width="1.5"/>
+      <circle cx="16" cy="16" r="4" fill="#22D3EE"/>
+      <text x="30" y="22" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600">Claude</text>
+      <text x="266" y="21" text-anchor="end" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">Junction</text>
+    </g>
+
+    <g transform="translate(864, 72)">
+      <rect x="0" y="0" width="280" height="32" rx="8" fill="#111C33" stroke="#1E3A5F" stroke-width="1.5"/>
+      <circle cx="16" cy="16" r="4" fill="#22D3EE"/>
+      <text x="30" y="22" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600">Codex</text>
+      <text x="266" y="21" text-anchor="end" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">Junction</text>
+    </g>
+
+    <g transform="translate(864, 110)">
+      <rect x="0" y="0" width="280" height="32" rx="8" fill="#111C33" stroke="#1E3A5F" stroke-width="1.5"/>
+      <circle cx="16" cy="16" r="4" fill="#22D3EE"/>
+      <text x="30" y="22" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600">Reasonix</text>
+      <text x="266" y="21" text-anchor="end" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">Junction</text>
+    </g>
+
+    <g transform="translate(864, 148)">
+      <rect x="0" y="0" width="280" height="32" rx="8" fill="#111C33" stroke="#1E3A5F" stroke-width="1.5"/>
+      <circle cx="16" cy="16" r="4" fill="#22D3EE"/>
+      <text x="30" y="22" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600">WorkBuddy</text>
+      <text x="266" y="21" text-anchor="end" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">Junction</text>
+    </g>
+
+    <g transform="translate(864, 186)">
+      <rect x="0" y="0" width="280" height="32" rx="8" fill="#111C33" stroke="#1E3A5F" stroke-width="1.5"/>
+      <circle cx="16" cy="16" r="4" fill="#22D3EE"/>
+      <text x="30" y="22" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600">Doubao</text>
+      <text x="266" y="21" text-anchor="end" fill="#22D3EE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">Junction</text>
+    </g>
+
+    <!-- Downstream Outputs (Emerald) -->
+    <g transform="translate(576, 246)">
+      <rect x="0" y="0" width="278" height="40" rx="10" fill="#0B2228" stroke="#059669" stroke-width="1.5"/>
+      <circle cx="18" cy="20" r="4.5" fill="#34D399"/>
+      <text x="32" y="26" fill="#ECFDF5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600">skills-manager.html</text>
+    </g>
+
+    <g transform="translate(866, 246)">
+      <rect x="0" y="0" width="278" height="40" rx="10" fill="#0B2228" stroke="#059669" stroke-width="1.5"/>
+      <circle cx="18" cy="20" r="4.5" fill="#34D399"/>
+      <text x="32" y="26" fill="#ECFDF5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600">README + Git Push</text>
+    </g>
+  </g>
+</svg>
