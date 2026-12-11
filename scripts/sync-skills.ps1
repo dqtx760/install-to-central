@@ -11,7 +11,7 @@ $targets = @(
 )
 
 Write-Host '=== Skill Sync Script ===' -ForegroundColor Cyan
-Write-Host 'Source: $source' -ForegroundColor Cyan
+Write-Host "Source: $source" -ForegroundColor Cyan
 Write-Host ''
 
 $totalNew = 0
@@ -21,7 +21,7 @@ $centralSkills = Get-ChildItem $source | Where-Object { $_.PSIsContainer } | For
 
 foreach ($target in $targets) {
     if (-not (Test-Path $target)) {
-        Write-Host '[CREATE] $target' -ForegroundColor Yellow
+        Write-Host "[CREATE] $target" -ForegroundColor Yellow
         New-Item -ItemType Directory -Path $target -Force | Out-Null
     }
 
@@ -47,7 +47,7 @@ foreach ($target in $targets) {
     $removedCount = 0
     Get-ChildItem -LiteralPath $target -Force -ErrorAction SilentlyContinue | ForEach-Object {
         if ($_.Attributes -band [IO.FileAttributes]::ReparsePoint) {
-            $ expectedCentral = Join-Path $source $_.Name
+            $expectedCentral = Join-Path $source $_.Name
             $linkTarget = $_.Target
             $pointsToCentral = ($linkTarget -and ($linkTarget -like "$source*"))
             if ($pointsToCentral -and -not (Test-Path -LiteralPath $expectedCentral)) {
